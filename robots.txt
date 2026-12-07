@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pouriyalakaieandi.github.io/sitemap.xml
